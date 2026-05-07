@@ -71,24 +71,7 @@ resta() {
   preguntar "$A - $B" "$res"
 }
 
-# -------- MULTIPLICACION --------
-multiplicacion() {
-  A=$((RANDOM % 100 + 1))  # 1-100
-  B=$((RANDOM % 10 + 1))   # 1-10
-  res=$((A * B))
-  preguntar "$A * $B" "$res"
-}
 
-# -------- DIVISION --------
-division() {
-  A=$((RANDOM % 20 + 1))  # 1-20
-  B=$((RANDOM % 10 + 1))  # 1-10
-
-  A=$((A * B))  # garantizar resultado entero
-
-  res=$((A / B))
-  preguntar "$A / $B" "$res"
-}
 
 # -------- MENU --------
 menu() {
